@@ -785,7 +785,7 @@ var min2phase = (function() {
 			this.moveSol = this.solutionToString();
 		}
 		if (depth2 != maxDep2 - 1) { //At least one solution has been found.
-			return this.probe >= this.probeMin ? 0 : 1;
+			return (this.sol <= 16 || this.probe >= this.probeMin) ? 0 : 1;
 		} else {
 			return 1;
 		}

@@ -13,7 +13,7 @@ const O = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 // Probe budget per cube: 25,000 search probes finds solutions <= 16-17 moves in ~1.5s per instance,
 // finishing all 10 instances in ~18s (well within the 60s container wall budget).
 const PROBE_MAX = 1_000_000;
-const PROBE_MIN = 25_000;
+const PROBE_MIN = 75_000;
 
 const searcher = new min2phase.Search();
 
